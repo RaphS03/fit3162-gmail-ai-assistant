@@ -1,0 +1,110 @@
+[
+ {
+  "model": "gemini-2.5-flash",
+  "variant": "thinking-off",
+  "task": "classify",
+  "size": "short",
+  "rep": 0,
+  "seconds": 0.52,
+  "in_tokens": null,
+  "out_tokens": null,
+  "thinking_tokens": null,
+  "error": "HTTPError: This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use a newer model for the latest features and improvements."
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "variant": "thinking-off",
+  "task": "classify",
+  "size": "medium",
+  "rep": 0,
+  "seconds": 0.49,
+  "in_tokens": null,
+  "out_tokens": null,
+  "thinking_tokens": null,
+  "error": "HTTPError: This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use a newer model for the latest features and improvements."
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "variant": "thinking-off",
+  "task": "classify",
+  "size": "long",
+  "rep": 0,
+  "seconds": 0.52,
+  "in_tokens": null,
+  "out_tokens": null,
+  "thinking_tokens": null,
+  "error": "HTTPError: This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use a newer model for the latest features and improvements."
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "variant": "thinking-off",
+  "task": "summarise",
+  "size": "short",
+  "rep": 0,
+  "seconds": 0.62,
+  "in_tokens": null,
+  "out_tokens": null,
+  "thinking_tokens": null,
+  "error": "HTTPError: This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use a newer model for the latest features and improvements."
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "variant": "thinking-off",
+  "task": "summarise",
+  "size": "medium",
+  "rep": 0,
+  "seconds": 0.66,
+  "in_tokens": null,
+  "out_tokens": null,
+  "thinking_tokens": null,
+  "error": "HTTPError: This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use a newer model for the latest features and improvements."
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "variant": "thinking-off",
+  "task": "summarise",
+  "size": "long",
+  "rep": 0,
+  "seconds": 0.7,
+  "in_tokens": null,
+  "out_tokens": null,
+  "thinking_tokens": null,
+  "error": "HTTPError: This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use a newer model for the latest features and improvements."
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "variant": "thinking-off",
+  "task": "draft",
+  "size": "short",
+  "rep": 0,
+  "seconds": 0.68,
+  "in_tokens": null,
+  "out_tokens": null,
+  "thinking_tokens": null,
+  "error": "HTTPError: This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use a newer model for the latest features and improvements."
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "variant": "thinking-off",
+  "task": "draft",
+  "size": "medium",
+  "rep": 0,
+  "seconds": 0.97,
+  "in_tokens": null,
+  "out_tokens": null,
+  "thinking_tokens": null,
+  "error": "HTTPError: This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use a newer model for the latest features and improvements."
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "variant": "thinking-off",
+  "task": "draft",
+  "size": "long",
+  "rep": 0,
+  "seconds": 0.81,
+  "in_tokens": null,
+  "out_tokens": null,
+  "thinking_tokens": null,
+  "error": "HTTPError: This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use a newer model for the latest features and improvements."
+ }
+]
