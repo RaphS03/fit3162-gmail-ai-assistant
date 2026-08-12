@@ -23,6 +23,15 @@ Do all of this signed in as the **dedicated project account**, not a personal on
 
 If step 7 fails, record the exact error — that alone is a finding.
 
+> **The add-on's icon is invisible if `logoUrl` 404s.** The original manifest pointed at a
+> `productlogos/gmail_2020q4/...` asset that no longer exists, and Gmail renders *nothing*
+> in the side-panel strip rather than falling back to a placeholder — the add-on is installed
+> and present in the DOM, but you cannot see or click it. Fixed here; if you ever swap the
+> logo, `curl -o /dev/null -w '%{http_code}'` it first.
+>
+> Also note the add-on declares only `contextualTriggers` and no `homepageTrigger`, so it
+> appears **only when a message is open**, never on the inbox list view.
+
 ---
 
 ## #100 — can other accounts install and run it?
