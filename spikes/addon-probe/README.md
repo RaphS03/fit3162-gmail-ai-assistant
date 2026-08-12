@@ -58,6 +58,22 @@ drive the demo script.
 
 ---
 
+## #100 (piggyback) — how much does Apps Script add to the LLM call?
+
+[`LatencyProbe.gs`](./LatencyProbe.gs), in a **separate standalone script** — not this
+add-on project. It needs the `script.external_request` scope, and adding that here would put
+an extra permission on the consent screen the install test above is measuring in its minimal
+form.
+
+#99 measured a worst case of 5.52s against the 30-second cap, but from a local machine — that
+excludes whatever Apps Script adds calling out from Google's infrastructure. Setup notes are at
+the top of the file; it logs three timed calls. Paste the log into #100.
+
+Baseline to compare against: ~1.06s for this model and thread size. Within a second or two and
+#99's budgets stand as written; dramatically larger and both #99 and #86 need revisiting.
+
+---
+
 ## #84 — what `allow` attribute is on the iframe?
 
 Apps Script documentation lists only HTML5 `sandbox` keywords and is silent on the iframe
